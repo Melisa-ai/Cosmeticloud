@@ -1,0 +1,46 @@
+Pediente: no muestra toda la información en los campos
+//Modal editar productos
+    document.addEventListener("DOMContentLoaded", function () {
+        const modalEditarProducto = document.getElementById('editarProducto');
+
+        modalEditarProducto.addEventListener('show.bs.modal', function (event) {
+            const button = event.relatedTarget; // Botón que abrió el modal
+
+            // Obtener los valores desde los data-attributes
+            const id = button.getAttribute('data-id');
+            const nombre = button.getAttribute('data-nombre');
+            const descripcion = button.getAttribute('data-descripcion');
+            const especificacion = button.getAttribute('data-especificacion');
+            const marca = button.getAttribute('data-marca');
+            const categoria = button.getAttribute('data-categoria');
+            const precioVenta = button.getAttribute('data-precio_venta');
+            const costo = button.getAttribute('data-costo');
+            const descuento = button.getAttribute('data-descuento');
+            const cantidadStock = button.getAttribute('data-cantidad_stock');
+            const stockMin = button.getAttribute('data-stockMinimo');
+            const tomo = button.getAttribute('data-tono');
+            const acabado = button.getAttribute('data-acabado');
+            const activo = button.getAttribute('data-activo');
+            // console.log({ id, nombre, descripcion });
+            // Asignarlos a los inputs del modal
+            document.getElementById('editProductoID').value = id;
+            document.getElementById('EditNombreProducto').value = nombre;
+            document.getElementById('EditDescripcion').value = descripcion;
+            document.getElementById('EditEspecificacion').value = descripcion;
+            document.getElementById('EditMarcaProducto').value = descripcion;
+            document.getElementById('EditCategoriaNuevoProducto').value = descripcion;
+            document.getElementById('EditPrecioProducto').value = descripcion;
+            document.getElementById('EditPrecioVenta').value = descripcion;
+            document.getElementById('EditDescuento').value = descripcion;
+            document.getElementById('EditStock').value = descripcion;
+            document.getElementById('EditStockMinimo').value = descripcion;
+            document.getElementById('EditTono').value = descripcion;
+            document.getElementById('EditAcabado').value = descripcion;
+            document.getElementById('EditTextura').value = descripcion;
+            document.getElementById('EditfechaCaducidad').value = descripcion;
+            document.getElementById('EditDestacado').value = descripcion;
+            document.getElementById('EditActivo').value = descripcion;
+
+            
+        });
+    });
